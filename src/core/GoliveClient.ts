@@ -142,7 +142,7 @@ export class GoliveClient {
     const headers: Record<string, string> = {
       'content-type': 'application/json',
       'accept': 'application/json',
-      'user-agent': `apwide-golive-azure (${taskId})`,
+      'user-agent': 'Golive Azure DevOps',
       ...tokenHeaders(apiToken),
       'Authorization': authenticationScheme === 'Token' ? 'Bearer ' + apiToken : 'Basic ' + toBase64(`${username}:${password}`)
     }
